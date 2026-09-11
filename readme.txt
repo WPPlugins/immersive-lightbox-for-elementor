@@ -4,7 +4,7 @@ Tags: lightbox, elementor, gallery, photoswipe, video lightbox
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/immersive-lightbox-for-elementor/
@@ -94,6 +94,11 @@ Elementor's native lightbox returns exactly as it was. The plugin claims clicks 
 6. Every Elementor URL field gains an "Open in lightbox" checkbox — buttons, icons and text links, including YouTube and Vimeo URLs.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* improved: Thumbnail navigation can now show a preview from self-hosted videos without poster images, when the browser allows it.
+* improved: The lightbox now prepares in idle time on pages that use it, making the first open feel faster.
 
 = 1.0.0 =
 Initial release.
