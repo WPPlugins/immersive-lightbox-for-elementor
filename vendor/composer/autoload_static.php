@@ -27,6 +27,7 @@ class ComposerStaticInitImmersiveLightboxForElementorPlugin
         'Arts\\ImmersiveLightbox\\Elementor\\UrlControlManager' => __DIR__ . '/../..' . '/src/php/Elementor/UrlControlManager.php',
         'Arts\\ImmersiveLightbox\\Options' => __DIR__ . '/../..' . '/src/php/Options.php',
         'Arts\\ImmersiveLightbox\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
+        'Arts\\ImmersiveLightbox\\WooCommerce\\ProductGallery' => __DIR__ . '/../..' . '/src/php/WooCommerce/ProductGallery.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 

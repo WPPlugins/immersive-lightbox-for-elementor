@@ -4,7 +4,7 @@ Tags: lightbox, elementor, gallery, photoswipe, video lightbox
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/immersive-lightbox-for-elementor/
@@ -37,6 +37,7 @@ Your Elementor images, galleries and videos already open in a lightbox. This plu
 = Works with =
 
 * Elementor Free — Image, Basic Gallery, Image Carousel and every widget that opens the native lightbox. Elementor Pro widgets, including the Media Carousel's video slides, work too.
+* WooCommerce — when your theme turns on WooCommerce's classic product gallery lightbox, product images and supported product videos open here instead, one gallery per product. The hover zoom stays.
 * Any theme.
 * Arts Cursor Follower for Elementor — adds a hover hint (magnifier, plus, or a text pill) over lightbox links.
 
@@ -80,9 +81,13 @@ Yes. Widgets already grouped by Elementor's slideshow setting stay grouped, and 
 
 No. Nothing heavy loads up front — the engine and its styles are fetched the first time a visitor opens the lightbox, and the plugin has zero dependencies.
 
+= Does it work with WooCommerce product galleries? =
+
+Yes. If your theme turns on WooCommerce's classic gallery lightbox, the plugin switches that one off and opens its images here, so a product page runs one lightbox instead of two. Each product's images and enabled product videos form one gallery. Captions follow the current image when a variation changes it.
+
 = What happens if I deactivate the plugin? =
 
-Elementor's native lightbox returns exactly as it was. The plugin claims clicks in the browser and never rewrites your content.
+Elementor's native lightbox returns exactly as it was, and so does WooCommerce's product gallery lightbox. The plugin claims clicks in the browser and never rewrites your content.
 
 == Screenshots ==
 
@@ -94,6 +99,12 @@ Elementor's native lightbox returns exactly as it was. The plugin claims clicks 
 6. Every Elementor URL field gains an "Open in lightbox" checkbox — buttons, icons and text links, including YouTube and Vimeo URLs.
 
 == Changelog ==
+
+= 1.0.3 =
+
+* added: the lightbox now takes over the WooCommerce product gallery, including image and video items grouped per product, and hover zoom keeps working.
+* added: themes and custom integrations can now use a standalone browser build of the lightbox with a clean open and close lifecycle.
+* fixed: product pages no longer show a second lightbox without its dark backdrop, and the lightbox styles no longer affect other lightboxes on the page.
 
 = 1.0.2 =
 

@@ -12,5 +12,6 @@ return array(
     'Arts\\ImmersiveLightbox\\Elementor\\UrlControlManager' => $baseDir . '/src/php/Elementor/UrlControlManager.php',
     'Arts\\ImmersiveLightbox\\Options' => $baseDir . '/src/php/Options.php',
     'Arts\\ImmersiveLightbox\\Plugin' => $baseDir . '/src/php/Plugin.php',
+    'Arts\\ImmersiveLightbox\\WooCommerce\\ProductGallery' => $baseDir . '/src/php/WooCommerce/ProductGallery.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
 );
