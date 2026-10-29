@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/immersive-lightbox',
-        'pretty_version' => '1.0.3',
-        'version' => '1.0.3.0',
+        'pretty_version' => '1.0.4',
+        'version' => '1.0.4.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -11,17 +11,17 @@
     ),
     'versions' => array(
         'arts/elementor-stubs' => array(
-            'pretty_version' => 'v4.3.3',
-            'version' => '4.3.3.0',
-            'reference' => '0f0a562a9c94c4db59715361e19dcf48f132a157',
+            'pretty_version' => 'v4.3.5',
+            'version' => '4.3.5.0',
+            'reference' => '91dd4da92ab9631314b5b5409cdffdbcd6c62e9e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/elementor-stubs',
             'aliases' => array(),
             'dev_requirement' => true,
         ),
         'arts/immersive-lightbox' => array(
-            'pretty_version' => '1.0.3',
-            'version' => '1.0.3.0',
+            'pretty_version' => '1.0.4',
+            'version' => '1.0.4.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -173,9 +173,9 @@
             'dev_requirement' => true,
         ),
         'phpstan/phpstan' => array(
-            'pretty_version' => '2.3.0',
-            'version' => '2.3.0.0',
-            'reference' => 'b1f9890d9af53a25c58129e78f0aadd31f90d7f4',
+            'pretty_version' => '2.3.2',
+            'version' => '2.3.2.0',
+            'reference' => '18bc23a0682f08591529377d271b5c4dfe9ed1dd',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpstan/phpstan',
             'aliases' => array(),
