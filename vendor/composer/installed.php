@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/immersive-lightbox',
-        'pretty_version' => '1.0.7',
-        'version' => '1.0.7.0',
+        'pretty_version' => '1.0.8',
+        'version' => '1.0.8.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -20,8 +20,8 @@
             'dev_requirement' => true,
         ),
         'arts/immersive-lightbox' => array(
-            'pretty_version' => '1.0.7',
-            'version' => '1.0.7.0',
+            'pretty_version' => '1.0.8',
+            'version' => '1.0.8.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -227,9 +227,9 @@
             'dev_requirement' => true,
         ),
         'phpunit/phpunit' => array(
-            'pretty_version' => '9.6.38',
-            'version' => '9.6.38.0',
-            'reference' => '8b5f757e8e92071bfdbfa93943f94f84c4e31007',
+            'pretty_version' => '9.6.39',
+            'version' => '9.6.39.0',
+            'reference' => '133394556c813b61aa3481a87bef8419d8ec95c0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpunit/phpunit',
             'aliases' => array(),

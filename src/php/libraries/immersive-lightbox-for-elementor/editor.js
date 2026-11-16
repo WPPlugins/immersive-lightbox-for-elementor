@@ -1,5 +1,5 @@
 /*!
- * Arts Immersive Lightbox for Elementor v1.0.7
+ * Arts Immersive Lightbox for Elementor v1.0.8
  * © 2026 Artem Semkin
  * License: GPLv3
  * https://artemsemkin.com/plugins/immersive-lightbox-for-elementor/
