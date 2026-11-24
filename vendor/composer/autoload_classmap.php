@@ -6,6 +6,13 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'ArtsImmersiveLightbox\\Arts\\Base\\Containers\\ManagersContainer' => $baseDir . '/vendor-prefixed/arts/base/src/php/Containers/ManagersContainer.php',
+    'ArtsImmersiveLightbox\\Arts\\Base\\Elementor\\CacheClear' => $baseDir . '/vendor-prefixed/arts/base/src/php/Elementor/CacheClear.php',
+    'ArtsImmersiveLightbox\\Arts\\Base\\Managers\\BaseManager' => $baseDir . '/vendor-prefixed/arts/base/src/php/Managers/BaseManager.php',
+    'ArtsImmersiveLightbox\\Arts\\Base\\Plugins\\BasePlugin' => $baseDir . '/vendor-prefixed/arts/base/src/php/Plugins/BasePlugin.php',
+    'ArtsImmersiveLightbox\\Composer\\Autoload\\ClassLoader' => $baseDir . '/vendor-prefixed/composer/ClassLoader.php',
+    'ArtsImmersiveLightbox\\Composer\\Autoload\\ComposerStaticInit662f2a584e5826f27083d882cf66582a' => $baseDir . '/vendor-prefixed/composer/autoload_static.php',
+    'ArtsImmersiveLightbox\\Composer\\InstalledVersions' => $baseDir . '/vendor-prefixed/composer/InstalledVersions.php',
     'Arts\\ImmersiveLightbox\\Elementor\\Controls\\UrlControl' => $baseDir . '/src/php/Elementor/Controls/UrlControl.php',
     'Arts\\ImmersiveLightbox\\Elementor\\CursorFollowerBridge' => $baseDir . '/src/php/Elementor/CursorFollowerBridge.php',
     'Arts\\ImmersiveLightbox\\Elementor\\KitLightboxSettings' => $baseDir . '/src/php/Elementor/KitLightboxSettings.php',
@@ -13,5 +20,6 @@ return array(
     'Arts\\ImmersiveLightbox\\Options' => $baseDir . '/src/php/Options.php',
     'Arts\\ImmersiveLightbox\\Plugin' => $baseDir . '/src/php/Plugin.php',
     'Arts\\ImmersiveLightbox\\WooCommerce\\ProductGallery' => $baseDir . '/src/php/WooCommerce/ProductGallery.php',
+    'ComposerAutoloaderInit662f2a584e5826f27083d882cf66582a' => $baseDir . '/vendor-prefixed/composer/autoload_real.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
 );
