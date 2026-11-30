@@ -26,7 +26,7 @@ class ComposerStaticInitImmersiveLightboxForElementorPlugin
         'ArtsImmersiveLightbox\\Arts\\Base\\Managers\\BaseManager' => __DIR__ . '/../..' . '/vendor-prefixed/arts/base/src/php/Managers/BaseManager.php',
         'ArtsImmersiveLightbox\\Arts\\Base\\Plugins\\BasePlugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/base/src/php/Plugins/BasePlugin.php',
         'ArtsImmersiveLightbox\\Composer\\Autoload\\ClassLoader' => __DIR__ . '/../..' . '/vendor-prefixed/composer/ClassLoader.php',
-        'ArtsImmersiveLightbox\\Composer\\Autoload\\ComposerStaticInit662f2a584e5826f27083d882cf66582a' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_static.php',
+        'ArtsImmersiveLightbox\\Composer\\Autoload\\ComposerStaticInit2b2aebce7d6e67f44801a13a11ae3aca' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_static.php',
         'ArtsImmersiveLightbox\\Composer\\InstalledVersions' => __DIR__ . '/../..' . '/vendor-prefixed/composer/InstalledVersions.php',
         'Arts\\ImmersiveLightbox\\Elementor\\Controls\\UrlControl' => __DIR__ . '/../..' . '/src/php/Elementor/Controls/UrlControl.php',
         'Arts\\ImmersiveLightbox\\Elementor\\CursorFollowerBridge' => __DIR__ . '/../..' . '/src/php/Elementor/CursorFollowerBridge.php',
@@ -35,7 +35,7 @@ class ComposerStaticInitImmersiveLightboxForElementorPlugin
         'Arts\\ImmersiveLightbox\\Options' => __DIR__ . '/../..' . '/src/php/Options.php',
         'Arts\\ImmersiveLightbox\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
         'Arts\\ImmersiveLightbox\\WooCommerce\\ProductGallery' => __DIR__ . '/../..' . '/src/php/WooCommerce/ProductGallery.php',
-        'ComposerAutoloaderInit662f2a584e5826f27083d882cf66582a' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_real.php',
+        'ComposerAutoloaderInit2b2aebce7d6e67f44801a13a11ae3aca' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_real.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
