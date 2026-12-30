@@ -2,8 +2,8 @@
   'root' => 
   array (
     'name' => 'arts/immersive-lightbox',
-    'pretty_version' => '1.0.13',
-    'version' => '1.0.13.0',
+    'pretty_version' => '1.0.14',
+    'version' => '1.0.14.0',
     'reference' => NULL,
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
