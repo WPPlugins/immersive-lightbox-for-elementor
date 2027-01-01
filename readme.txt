@@ -4,7 +4,7 @@ Tags: lightbox, elementor, gallery, photoswipe, video lightbox
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.14
+Stable tag: 1.0.15
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 GitHub Plugin URI: https://github.com/artkrsk/immersive-lightbox-for-elementor/
@@ -15,9 +15,13 @@ A PhotoSwipe lightbox that replaces Elementor's native one: cinematic transition
 
 Your Elementor images, galleries and videos already open in a lightbox. This plugin makes that moment the best part of the page. Activate it and the native lightbox is replaced with an immersive, PhotoSwipe-powered one: the kind of cinematic, premium feel that usually stays locked inside high-end portfolio themes, now on any Elementor site with zero setup.
 
-= ✅ Used in Velum and Trigger themes =
+= ✅ Used in these themes =
 
-Velum, my portfolio theme for architects and studios, opens its images and videos in this lightbox. Trigger, my AJAX portfolio theme, installs it during setup for the same job. [Velum's page](https://artemsemkin.com/themes/velum/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=immersive-lightbox-for-elementor) and [Trigger's page](https://artemsemkin.com/themes/trigger/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=immersive-lightbox-for-elementor) have live demos to try it.
+These portfolio themes open their images and videos in this lightbox. Each has a live demo:
+
+* **[Velum](https://artemsemkin.com/themes/velum/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=immersive-lightbox-for-elementor)**: for architects and interior designers
+* **[Trigger](https://artemsemkin.com/themes/trigger/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=immersive-lightbox-for-elementor)**: for photographers and filmmakers
+* **[Asli](https://artemsemkin.com/themes/asli/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=immersive-lightbox-for-elementor)**: for photographers and creative studios
 
 = What you get =
 
@@ -103,6 +107,12 @@ Elementor's native lightbox returns exactly as it was, and so does WooCommerce's
 6. Every Elementor URL field gains an "Open in lightbox" checkbox — buttons, icons and text links, including YouTube and Vimeo URLs.
 
 == Changelog ==
+
+= 1.0.15 – January 1, 2027 =
+
+* fixed: the opening picture no longer starts larger than it was on hover-zoom cards.
+* fixed: the clicked picture no longer shows beside the flying copy near the screen edge.
+* fixed: on right-to-left pages, the thumbnail strip follows the active slide.
 
 = 1.0.14 – December 29, 2026 =
 

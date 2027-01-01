@@ -4,7 +4,7 @@
 
 namespace ArtsImmersiveLightbox\Composer\Autoload;
 
-class ComposerStaticInitd37c13a0a9d81a03d48644bc01b6af22
+class ComposerStaticInit59ef7d4ea8b3ca91ce67eae2db9a5966
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
@@ -31,9 +31,9 @@ class ComposerStaticInitd37c13a0a9d81a03d48644bc01b6af22
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitd37c13a0a9d81a03d48644bc01b6af22::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitd37c13a0a9d81a03d48644bc01b6af22::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitd37c13a0a9d81a03d48644bc01b6af22::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit59ef7d4ea8b3ca91ce67eae2db9a5966::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit59ef7d4ea8b3ca91ce67eae2db9a5966::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit59ef7d4ea8b3ca91ce67eae2db9a5966::$classMap;
 
         }, null, ClassLoader::class);
     }
